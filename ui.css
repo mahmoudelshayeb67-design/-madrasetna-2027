@@ -56,3 +56,10 @@ a:active,button:active,label:active{filter:brightness(.86);transform:scale(.98)}
 .picker label{grid-column:1/-1;display:flex;align-items:center;justify-content:center;gap:8px;border-top:1px solid #e5eaf2;cursor:pointer;font-size:16px}
 .picker input{width:21px;height:21px;margin:0}
 .picker label:has(:checked){background:#dcf9eb;color:#076346}
+nav[dir=rtl]{display:flex;align-items:center;justify-content:space-between;gap:6px}
+#display-mode{margin:0;background:#eef0ff;color:#293b99;border:1px solid #c2cbfb;padding:8px 11px;border-radius:12px;font:600 14px system-ui;min-height:44px;cursor:pointer;touch-action:manipulation}
+#display-mode:active{background:#ccd5ff}
+.wide #display-mode{background:#3545bf;color:white;font-size:22px;min-height:62px}
+.wide .picker{max-width:940px}
+.wide .models{grid-template-columns:repeat(6,1fr)}
+.wide body:has(#exam){max-width:1080px}
